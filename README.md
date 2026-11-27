@@ -1,7 +1,6 @@
 # slo-burn-rate
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-slo-burn-rate)](https://pypi.org/project/trysac-slo-burn-rate/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-slo-burn-rate)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u041-slo-burn-rate/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u041-slo-burn-rate/actions/workflows/ci.yml)
 
 SLO error budget math and Google SRE multi-window, multi-burn-rate alert evaluation as a pure library and a CLI over timestamped good and bad counts.
@@ -12,10 +11,12 @@ Teams define availability SLOs but alert on raw error counts, which either pages
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-slo-burn-rate
+pip install "git+https://github.com/Trysac/u041-slo-burn-rate"
 # or
-uv add trysac-slo-burn-rate
+uv add "git+https://github.com/Trysac/u041-slo-burn-rate"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
